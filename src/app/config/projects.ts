@@ -124,6 +124,69 @@ export const projects: Project[] = [
   },
   {
     id: 5,
+    title: 'Đa Khoa Vạn Thành Website',
+    description:
+      'A multi-specialty general clinic website designed to present medical services, specialty departments, clinic branch details, and streamline patient appointment booking.',
+    role: 'Web Developer',
+    problem:
+      'A multi-branch healthcare clinic needs an accessible, intuitive online platform where patients can explore clinical specialties, review health check-up packages, and book medical appointments easily.',
+    highlights: [
+      'Customized and maintained responsive website layouts on Haravan using Liquid templates, HTML5, CSS3, and JavaScript.',
+      'Developed detailed section pages for medical specialties (Internal Medicine, ENT, Dental, Diagnostics, Health screening).',
+      'Integrated online appointment and consultation forms with Google Sheets via Google Apps Script for automated lead capture.',
+      'Configured on-page SEO, canonical URLs, structured schema data, and metadata for healthcare service discoverability.',
+      'Implemented patient interaction channels including click-to-call hotline, Zalo chat integration, and multi-branch direction maps.',
+    ],
+    impact:
+      'Enhanced the clinic online reach and digital patient service experience, making it easier for patients to discover medical specialties and schedule consultations online.',
+    tags: [
+      'Haravan',
+      'Liquid',
+      'JavaScript',
+      'HTML',
+      'CSS',
+      'Google Sheets API',
+      'Google Apps Script',
+      'SEO',
+      'Healthcare Web',
+    ],
+    liveLink: 'https://dakhoavanthanh.vn/',
+    githubLink: '',
+    type: 'Website & Business Integration',
+  },
+  {
+    id: 6,
+    title: 'VMI Group - Corporate Website',
+    description:
+      'The official corporate identity website for Van Thanh Medical Investment JSC (VMI Group), showcasing the healthcare ecosystem, subsidiary brands, strategic vision, and corporate partnerships.',
+    role: 'Web Developer',
+    problem:
+      'A medical investment and healthcare group requires a unified corporate digital presence to showcase its brand identity, healthcare network, development milestones, and partnership/recruitment opportunities.',
+    highlights: [
+      'Developed and customized corporate website templates and UI components on Haravan using Liquid, HTML5, modern CSS, and JavaScript.',
+      'Constructed dedicated sections presenting the corporate structure, member healthcare brands (Nha Khoa Vạn Thành, Đa Khoa Vạn Thành), and group vision.',
+      'Built responsive, high-performance layouts aligned with corporate branding standards and custom typography.',
+      'Integrated corporate inquiry, partnership contact forms, and career/recruitment application workflows.',
+      'Configured technical SEO, OpenGraph tags, sitemaps, and robots directives to boost corporate brand presence and organic search authority.',
+    ],
+    impact:
+      'Established a professional corporate portal representing VMI Group healthcare investment ecosystem, connecting prospective partners, clients, and talent.',
+    tags: [
+      'Haravan',
+      'Liquid',
+      'JavaScript',
+      'HTML',
+      'CSS',
+      'Corporate Website',
+      'SEO',
+      'Web Development',
+    ],
+    liveLink: 'https://vmigroup.com.vn/',
+    githubLink: '',
+    type: 'Corporate Web Development',
+  },
+  {
+    id: 7,
     title: 'Viet Adventures',
     description:
       'A self-guided travel mobile application built with React Native and JavaScript, designed to help users explore destinations across Vietnam through location-based features, interactive activities, and travel progress tracking.',

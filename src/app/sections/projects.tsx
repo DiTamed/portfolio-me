@@ -89,6 +89,12 @@ const Projects: React.FC = () => {
         'bg-amber-500/15 text-amber-950 border-amber-500/30 dark:bg-amber-500/20 dark:text-amber-200 dark:border-amber-500/20',
       RDS: 'bg-amber-500/15 text-amber-950 border-amber-500/30 dark:bg-amber-500/20 dark:text-amber-200 dark:border-amber-500/20',
       S3: 'bg-amber-500/15 text-amber-950 border-amber-500/30 dark:bg-amber-500/20 dark:text-amber-200 dark:border-amber-500/20',
+      Haravan:
+        'bg-orange-600/15 text-orange-900 border-orange-600/30 dark:bg-orange-600/20 dark:text-orange-300 dark:border-orange-600/20',
+      Liquid:
+        'bg-cyan-600/15 text-cyan-900 border-cyan-600/30 dark:bg-cyan-600/20 dark:text-cyan-300 dark:border-cyan-600/20',
+      SEO:
+        'bg-teal-600/15 text-teal-900 border-teal-600/30 dark:bg-teal-600/20 dark:text-teal-300 dark:border-teal-600/20',
       default:
         'bg-emerald-500/10 text-emerald-800 border-emerald-500/25 dark:bg-emerald-500/10 dark:text-emerald-300 dark:border-emerald-500/20',
     };

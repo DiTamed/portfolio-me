@@ -73,9 +73,13 @@ export const resumeContent: ResumeContent = {
         'Worked on digital transformation initiatives for the healthcare sector, including clinic website customization and patient-facing digital services.',
       bullets: [
         [
-          { kind: 'text', text: 'Customized and maintained clinic websites on the ' },
+          { kind: 'text', text: 'Customized, deployed, and maintained key web properties on the ' },
           { kind: 'strong', text: 'Haravan platform' },
-          { kind: 'text', text: ' using HTML, CSS, JavaScript, and Liquid.' },
+          { kind: 'text', text: ' using Liquid, HTML, CSS, and JavaScript, including ' },
+          { kind: 'strong', text: 'VMI Group' },
+          { kind: 'text', text: ' (vmigroup.com.vn), ' },
+          { kind: 'strong', text: 'Đa Khoa Vạn Thành' },
+          { kind: 'text', text: ' (dakhoavanthanh.vn), and Nha Khoa Vạn Thành (nhakhoavanthanh.com.vn).' },
         ],
         [
           {
@@ -289,6 +293,105 @@ export const resumeContent: ResumeContent = {
         ],
       ],
       tags: ['Python', 'FastAPI', 'HTTPX', 'REST API', 'Open-Meteo', 'Swagger', 'Render'],
+    },
+    {
+      title: 'Đa Khoa Vạn Thành — General Clinic Website',
+      subtitle: [
+        { kind: 'text', text: 'General clinic website · ' },
+        { kind: 'em', text: 'Web Developer' },
+      ],
+      linkLabel: 'dakhoavanthanh.vn',
+      linkHref: 'https://dakhoavanthanh.vn/',
+      bullets: [
+        [
+          { kind: 'text', text: 'Customized and developed clinic website interfaces on the ' },
+          { kind: 'strong', text: 'Haravan platform' },
+          { kind: 'text', text: ' using Liquid, HTML5, CSS3, and JavaScript.' },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Structured specialty service pages (Internal Medicine, ENT, Dental, Diagnostics, Health screening), doctor profiles, and multi-branch information.',
+          },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Integrated online medical appointment and consultation forms connected to Google Sheets via Google Apps Script for automated lead handling.',
+          },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Optimized on-page SEO, canonical URLs, schema markup, and mobile responsiveness for healthcare search discoverability.',
+          },
+        ],
+      ],
+      tags: ['Haravan', 'Liquid', 'JavaScript', 'HTML/CSS', 'SEO', 'Google Apps Script'],
+    },
+    {
+      title: 'VMI Group — Corporate Website',
+      subtitle: [
+        { kind: 'text', text: 'Corporate healthcare website · ' },
+        { kind: 'em', text: 'Web Developer' },
+      ],
+      linkLabel: 'vmigroup.com.vn',
+      linkHref: 'https://vmigroup.com.vn/',
+      bullets: [
+        [
+          { kind: 'text', text: 'Built and customized the corporate identity website on ' },
+          { kind: 'strong', text: 'Haravan' },
+          { kind: 'text', text: ' using Liquid templates, HTML5, modern CSS, and JavaScript.' },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Presented the corporate healthcare ecosystem, highlighting member brands (Nha Khoa Vạn Thành, Đa Khoa Vạn Thành) and group vision.',
+          },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Built responsive UI sections, corporate contact, partnership inquiries, and recruitment application flows.',
+          },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Implemented technical SEO, OpenGraph metadata, site verification, and performance optimizations.',
+          },
+        ],
+      ],
+      tags: ['Haravan', 'Liquid', 'JavaScript', 'Corporate Website', 'SEO', 'Web Development'],
+    },
+    {
+      title: 'Nha Khoa Vạn Thành Website',
+      subtitle: [
+        { kind: 'text', text: 'Dental clinic website · ' },
+        { kind: 'em', text: 'Web Developer' },
+      ],
+      linkLabel: 'nhakhoavanthanh.com.vn',
+      linkHref: 'https://nhakhoavanthanh.com.vn/',
+      bullets: [
+        [
+          { kind: 'text', text: 'Customized clinic website layouts and content using the ' },
+          { kind: 'strong', text: 'Haravan platform' },
+          { kind: 'text', text: ' and Liquid templates.' },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Integrated appointment and consultation forms with Google Sheets and workflow automation via n8n and Zalo OA.',
+          },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Optimized SEO configuration, redirects, metadata, and responsive performance.',
+          },
+        ],
+      ],
+      tags: ['Haravan', 'Liquid', 'JavaScript', 'Google Sheets API', 'n8n', 'Zalo OA', 'SEO'],
     },
   ],
 
