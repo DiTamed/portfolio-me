@@ -10,7 +10,7 @@ import { projects } from '@/app/config/projects';
 export const portfolioConfig: PortfolioConfig = {
   siteMetadata: {
     title: 'Ditamed',
-    description: 'Portfolio website by Ditamed',
+    description: 'Portfolio of Nguyễn Duy Tâm, Full-stack Developer',
     author: 'Ditamed',
   },
 
@@ -30,10 +30,10 @@ export const portfolioConfig: PortfolioConfig = {
   sections: {
     home: {
       greeting: "Hi, I'm",
-      name: 'Ditamed NDT',
-      typingTexts: ['Front-end & Full-stack Development', 'Solving complex problems'],
+      name: 'Nguyễn Duy Tâm',
+      typingTexts: ['Full-stack Development', 'Web & Mobile Applications'],
       description:
-        'Full-stack developer focused on building user-friendly web applications, robust backend systems, and practical software solutions that turn ideas into reality.',
+        'Full-stack Developer building responsive web and mobile applications, with experience across frontend development, REST API integration, databases, and backend services.',
       scrollIndicatorText: 'Scroll to explore',
     },
 
@@ -42,45 +42,45 @@ export const portfolioConfig: PortfolioConfig = {
       subtitle: 'Me',
 
       bio: [
-        "Hi, I'm Nguyễn Duy Tâm, a software developer from Vietnam who enjoys building practical applications and turning ideas into functional digital solutions.",
+        "Hi, I'm Nguyễn Duy Tâm, a Full-stack Developer in Ho Chi Minh City. I build responsive applications and connect user-facing experiences with APIs, data, and backend services.",
 
-        'My development experience spans frontend and backend technologies, including ReactJS, JavaScript, Python, and FastAPI. I enjoy building user-friendly interfaces, developing APIs, and working with data to solve real-world problems.',
+        'I have worked with ReactJS, Next.js, TypeScript, JavaScript, HTML, and CSS, and integrated REST APIs and backend services. My experience includes healthcare storefronts, customer booking flows, client projects, and learning platforms.',
 
-        "Through personal projects and practical development experience, I've continued to strengthen my problem-solving skills, improve my code quality, and learn how to design and structure maintainable applications. I'm always eager to explore new technologies and grow as a Full-stack Developer.",
+        'Recent work includes reducing clinic storefront page load time by 90%, cutting revision rounds by 70%, and contributing to an LMS with a RAG-based AI Tutor.',
       ],
 
       details: [
-        { label: 'Location', value: 'Vietnam' },
+        { label: 'Location', value: 'Ho Chi Minh City' },
         { label: 'Focus', value: 'Full-stack Development' },
       ],
 
       qualities: [
         {
           icon: 'Rocket',
-          title: 'Problem Solver',
+          title: 'Healthcare Digital Solutions',
           description:
-            'I enjoy analyzing requirements, breaking down complex problems, and developing practical solutions that address real-world needs.',
+            'Researched and proposed healthcare digital transformation solutions, with five proposals adopted.',
           gradient: 'from-emerald-500 to-blue-500',
         },
         {
           icon: 'Code',
-          title: 'Frontend Developer',
+          title: 'Responsive Interfaces',
           description:
-            'I build responsive and user-friendly web interfaces using ReactJS, Next.JS, JavaScript, Typescript, and modern frontend development practices.',
+            'Builds responsive web experiences with ReactJS, Next.js, TypeScript, JavaScript, HTML, and CSS.',
           gradient: 'from-blue-500 to-violet-500',
         },
         {
           icon: 'Lightbulb',
-          title: 'Backend Developer',
+          title: 'Backend & API Integration',
           description:
-            'I develop backend APIs and application logic using Python, FastAPI, Node.js, and JavaScript, focusing on clean code structure, reliable data processing, and maintainable backend solutions.',
+            'Connects frontend workflows with REST APIs, backend services, and Zalo Mini Apps using the ZMP SDK.',
           gradient: 'from-purple-500 to-indigo-500',
         },
         {
           icon: 'BarChart3',
-          title: 'Practical Solution Builder',
+          title: 'Full-stack Projects',
           description:
-            'I enjoy building useful software solutions, from weather data APIs to Excel reporting and reconciliation systems that help streamline workflows.',
+            'Contributes to end-to-end projects with Next.js, NestJS, Prisma, Supabase, and RAG-based AI features.',
           gradient: 'from-indigo-500 to-cyan-500',
         },
       ],
@@ -90,7 +90,7 @@ export const portfolioConfig: PortfolioConfig = {
       title: 'My',
       subtitle: 'Projects',
       description:
-        "Here's a selection of projects that showcase my skills and passion for building exceptional digital experiences across different platforms.",
+        'Selected web and mobile projects spanning learning platforms, company websites, and location-based travel experiences.',
       projects: projects,
       viewMoreButton: {
         label: 'View More Projects',

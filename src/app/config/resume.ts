@@ -4,7 +4,7 @@ export const resumeContent: ResumeContent = {
   header: {
     firstName: 'NGUYỄN DUY',
     lastName: 'TÂM',
-    title: 'Full-stack Development ',
+    title: 'Full-stack Developer',
     tagline: '// Web & Mobile Applications',
     contacts: [
       { kind: 'plain', text: 'Ho Chi Minh City, Vietnam' },
@@ -23,7 +23,7 @@ export const resumeContent: ResumeContent = {
   },
 
   sectionTitles: {
-    careerPath: 'Career Objective',
+    careerPath: 'Profile',
     experience: 'Work Experience',
     projects: 'Projects',
     education: 'Education',
@@ -35,31 +35,25 @@ export const resumeContent: ResumeContent = {
   careerPath: {
     lines: [
       [
-        { kind: 'text', text: 'I am a ' },
-        { kind: 'strong', text: 'Full-stack Developer' },
         {
           kind: 'text',
-          text: ' with hands-on experience in frontend development, backend API development, and application integration. I enjoy building practical web and mobile applications that address real user and business needs.',
+          text: 'Full-stack Developer with a strong frontend foundation, experienced in building ',
         },
+        { kind: 'strong', text: 'responsive web applications and Zalo Mini Apps' },
+        { kind: 'text', text: ' for healthcare, education, and client projects.' },
       ],
       [
-        { kind: 'text', text: 'My technical experience includes ' },
+        { kind: 'text', text: 'Skilled in ' },
         {
           kind: 'strong',
-          text: 'React, React Native, Next.js, TypeScript, JavaScript, Python, and FastAPI',
+          text: 'ReactJS, Next.js, TypeScript, JavaScript, HTML, and CSS',
         },
-        {
-          kind: 'text',
-          text: ', along with database integration, third-party services, and deployment workflows.',
-        },
+        { kind: 'text', text: ', with experience integrating REST APIs and backend services.' },
       ],
       [
-        { kind: 'text', text: 'I aim to keep improving my ' },
-        { kind: 'strong', text: 'full-stack engineering skills' },
-        {
-          kind: 'text',
-          text: ' by writing maintainable code, collaborating effectively, and delivering reliable, user-focused software.',
-        },
+        { kind: 'text', text: 'Delivered measurable improvements, including a ' },
+        { kind: 'strong', text: '90% reduction in page load time' },
+        { kind: 'text', text: ' and 70% fewer revision rounds.' },
       ],
     ],
   },
@@ -67,331 +61,160 @@ export const resumeContent: ResumeContent = {
   experience: [
     {
       company: 'Van Thanh Medical Investment Joint Stock Company',
-      dateRange: 'Dec 2025 — May 2026',
+      dateRange: 'Dec 2025 — May 2026 · Ho Chi Minh City',
       role: 'Front-end Developer',
       summary:
-        'Worked on digital transformation initiatives for the healthcare sector, including clinic website customization and patient-facing digital services.',
+        'Sole developer of a Zalo Mini App integrated with the website appointment booking system, alongside clinic storefront development.',
       bullets: [
         [
-          { kind: 'text', text: 'Customized, deployed, and maintained key web properties on the ' },
-          { kind: 'strong', text: 'Haravan platform' },
-          { kind: 'text', text: ' using Liquid, HTML, CSS, and JavaScript, including ' },
-          { kind: 'strong', text: 'VMI Group' },
-          { kind: 'text', text: ' (vmigroup.com.vn), ' },
-          { kind: 'strong', text: 'Đa Khoa Vạn Thành' },
-          { kind: 'text', text: ' (dakhoavanthanh.vn), and Nha Khoa Vạn Thành (nhakhoavanthanh.com.vn).' },
+          { kind: 'text', text: 'Designed and developed a ' },
+          { kind: 'strong', text: 'Zalo Mini App as the sole developer' },
+          {
+            kind: 'text',
+            text: ', integrating it with the website appointment booking system to streamline booking and registration.',
+          },
+        ],
+        [
+          { kind: 'text', text: 'Customized and maintained ' },
+          { kind: 'strong', text: '5 clinic storefronts on Haravan' },
+          {
+            kind: 'text',
+            text: ' using Liquid, HTML, CSS, and JavaScript, reducing page load time by ',
+          },
+          { kind: 'strong', text: '90%' },
+          { kind: 'text', text: '.' },
         ],
         [
           {
             kind: 'text',
-            text: 'Developed and maintained website components and pages for clinic services, branch information, and customer contact.',
+            text: 'Researched and proposed digital transformation solutions for healthcare; ',
           },
-        ],
-        [
-          { kind: 'text', text: 'Contributed to an independently developed ' },
-          { kind: 'strong', text: 'Zalo Mini App' },
-          { kind: 'text', text: ' to improve patient engagement and access to clinic services.' },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Integrated appointment and consultation forms with Google Sheets and automated notifications through workflow tools.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Worked on website SEO configuration, redirects, metadata, and performance improvements.',
-          },
+          { kind: 'strong', text: '5 proposals were adopted' },
+          { kind: 'text', text: '.' },
         ],
       ],
-      tags: ['HTML', 'CSS', 'JavaScript', 'Liquid', 'Haravan', 'Zalo Mini App', 'SEO'],
+      tags: ['Zalo Mini App', 'Haravan', 'Liquid', 'HTML', 'CSS', 'JavaScript'],
     },
     {
       company: 'Theta Business Solution Co., Ltd.',
-      dateRange: 'June 2025 — Nov 2025',
+      dateRange: 'Jun 2025 — Nov 2025 · Ho Chi Minh City',
       role: 'Front-end Developer',
       summary:
-        'Delivered frontend solutions for client projects, including interactive web applications and custom Zalo Mini Apps.',
+        'Delivered three client projects across two industries using ReactJS and custom Zalo Mini Apps.',
       bullets: [
         [
-          { kind: 'text', text: 'Developed interactive web application interfaces using ' },
-          { kind: 'strong', text: 'ReactJS' },
-          { kind: 'text', text: ' and related frontend technologies.' },
+          {
+            kind: 'text',
+            text: 'Built responsive interfaces in ReactJS, JavaScript, HTML5, and CSS3 from business requirements, reducing revision rounds by ',
+          },
+          { kind: 'strong', text: '70%' },
+          { kind: 'text', text: '.' },
         ],
         [
-          { kind: 'text', text: 'Built and customized ' },
-          { kind: 'strong', text: 'Zalo Mini Apps' },
-          { kind: 'text', text: ' to support client and business requirements.' },
+          { kind: 'text', text: 'Integrated REST APIs and met sprint deadlines across ' },
+          { kind: 'strong', text: '3 client projects in 2 industries' },
+          { kind: 'text', text: ', including custom Zalo Mini Apps built with the ZMP SDK.' },
         ],
         [
           {
             kind: 'text',
-            text: 'Improved user experience and interface behavior to align with functional requirements and business goals.',
+            text: 'Aligned UX flows with functional specifications and earned client sign-off on first review in ',
           },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Worked on tailored software solutions for different clients and use cases.',
-          },
+          { kind: 'strong', text: 'all 3 projects' },
+          { kind: 'text', text: '.' },
         ],
       ],
-      tags: ['ReactJS', 'JavaScript', 'Frontend Development', 'Zalo Mini Apps'],
+      tags: ['ReactJS', 'JavaScript', 'HTML5', 'CSS3', 'ZMP SDK', 'Zalo Mini Apps', 'REST API'],
     },
   ],
 
   projects: [
     {
-      title: 'Duong Nguyen Huynh — Company Website',
+      title: 'LMS with RAG-based AI Tutor',
       subtitle: [
-        { kind: 'text', text: 'Company website · ' },
-        { kind: 'em', text: 'Full-stack development' },
+        {
+          kind: 'text',
+          text: 'Full-stack Developer (frontend lead) · Team of 2 · Jun 2026 — Present',
+        },
       ],
+      linkLabel: 'uit-lms.vercel.app',
+      linkHref: 'https://uit-lms.vercel.app',
+      bullets: [
+        [
+          { kind: 'text', text: 'Building responsive, role-based dashboards for ' },
+          { kind: 'strong', text: 'admin, teacher, and student' },
+          {
+            kind: 'text',
+            text: ' roles, including course player, progress tracking, quizzes, and assignments.',
+          },
+        ],
+        [
+          { kind: 'text', text: 'Integrated ' },
+          { kind: 'strong', text: '10 REST API endpoints' },
+          {
+            kind: 'text',
+            text: ', Vietnamese/English i18n, multi-tenant request headers, and timezone handling.',
+          },
+        ],
+        [
+          {
+            kind: 'text',
+            text: 'Contributing to the NestJS RAG AI Tutor and designing an evaluation of ',
+          },
+          { kind: 'strong', text: '4 retrieval setups' },
+          { kind: 'text', text: '.' },
+        ],
+      ],
+      tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'React Query', 'NestJS', 'REST API', 'RAG'],
+    },
+    {
+      title: 'Duong Nguyen Huynh — Company Website',
+      subtitle: [{ kind: 'em', text: 'Freelance Full-stack Developer' }],
       linkLabel: 'duongnguyenhuynh.com',
       linkHref: 'https://duongnguyenhuynh.com/',
       bullets: [
         [
-          { kind: 'text', text: 'Developed the website frontend using ' },
+          {
+            kind: 'text',
+            text: 'Built and deployed an end-to-end company website to present the business, products, and services, and support customer inquiries.',
+          },
+        ],
+        [
+          { kind: 'text', text: 'Developed the frontend with ' },
           { kind: 'strong', text: 'Next.js and TypeScript' },
-          { kind: 'text', text: '.' },
-        ],
-        [
-          { kind: 'text', text: 'Implemented backend functionality and database access using ' },
-          { kind: 'strong', text: 'Prisma and Supabase' },
-          { kind: 'text', text: '.' },
-        ],
-        [
           {
             kind: 'text',
-            text: 'Built pages for company information, product and service presentation, and customer contact.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Handled SEO-related configuration and the end-to-end workflow from frontend and backend development to deployment.',
+            text: ', using Prisma and Supabase for data; configured SEO and site structure to improve search visibility.',
           },
         ],
       ],
-      tags: ['Next.js', 'TypeScript', 'Prisma', 'Supabase', 'SEO', 'Deployment'],
+      tags: ['Next.js', 'TypeScript', 'Prisma', 'Supabase', 'SEO'],
     },
     {
-      title: 'Learning Management System (LMS)',
-      subtitle: [
-        { kind: 'text', text: 'Online learning platform · ' },
-        { kind: 'em', text: 'Frontend & UI/UX design' },
-      ],
-      linkLabel: 'lms-feweb-uit.vercel.app/vi',
-      linkHref: 'https://lms-feweb-uit.vercel.app/vi',
-      bullets: [
-        [
-          { kind: 'text', text: 'Designed the platform UI/UX in ' },
-          { kind: 'strong', text: 'Figma' },
-          { kind: 'text', text: ' and implemented the frontend using Next.js and TypeScript.' },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Built interfaces for course browsing, lesson access, and online learning flows.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Implemented assessment interfaces with answer selection, text input, and checkbox question formats.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Focused on reusable components, clear navigation, and a consistent learning experience.',
-          },
-        ],
-      ],
-      tags: ['Next.js', 'TypeScript', 'React', 'Figma', 'UI/UX', 'Tailwind CSS'],
-    },
-    {
-      title: 'Viet Adventures — Travel App',
-      subtitle: [
-        { kind: 'text', text: 'Tourism mobile application · ' },
-        { kind: 'em', text: 'Frontend Developer' },
-      ],
-      linkLabel: 'FPT Polytechnic project feature',
+      title: 'Viet Adventures Travel App',
+      subtitle: [{ kind: 'text', text: 'Front-end Developer · Sep 2024 — Dec 2024' }],
+      linkLabel: 'HIST 2024 award feature',
       linkHref:
         'https://caodang.fpt.edu.vn/tin-tuc-poly/sinh-vien-fpt-polytechnic-toa-sang-tai-cuoc-thi-khoi-nghiep-doi-moi-sang-tao-du-lich.html',
       bullets: [
         [
-          { kind: 'text', text: 'Developed mobile application interfaces using ' },
-          { kind: 'strong', text: 'React Native and JavaScript' },
+          { kind: 'text', text: 'Built a quest-based travel app that won ' },
+          { kind: 'strong', text: '1st Prize at HIST 2024' },
+          { kind: 'text', text: '.' },
+        ],
+        [
+          { kind: 'text', text: 'Integrated three payment gateways: ' },
+          { kind: 'strong', text: 'PayOS, MoMo, and ZaloPay' },
           { kind: 'text', text: '.' },
         ],
         [
           {
             kind: 'text',
-            text: 'Implemented user rating and review features for travel destinations and experiences.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Integrated MoMo and other e-wallet payment options into the app payment flow.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Implemented GPS-based features and a Vietnam map for tracking provinces visited by users.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Integrated text-to-speech features for audio travel information and contributed to interactive mini-games.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'The project received first prize in a tourism innovation and startup competition for Ho Chi Minh City and the Mekong Delta region.',
+            text: 'Implemented GPS tracking, arrival detection, interactive maps, and Text-to-Speech audio guides.',
           },
         ],
       ],
-      tags: ['React Native', 'JavaScript', 'GPS', 'Maps', 'MoMo', 'Text-to-Speech'],
-    },
-    {
-      title: 'Weather Forecast Analysis API',
-      subtitle: [
-        { kind: 'text', text: 'Weather data service · ' },
-        { kind: 'em', text: 'Backend Developer' },
-      ],
-      linkLabel: 'Weather API documentation',
-      linkHref: 'https://weather-backend-0n6d.onrender.com/docs',
-      bullets: [
-        [
-          { kind: 'text', text: 'Built RESTful API endpoints using ' },
-          { kind: 'strong', text: 'Python and FastAPI' },
-          { kind: 'text', text: ' to serve current, historical, and forecast weather data.' },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Integrated Open-Meteo weather and geocoding APIs to support location-based queries.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Processed weather data including temperature, humidity, and feels-like temperature for frontend consumption.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Published interactive API documentation with Swagger/OpenAPI and deployed the backend on Render.',
-          },
-        ],
-      ],
-      tags: ['Python', 'FastAPI', 'HTTPX', 'REST API', 'Open-Meteo', 'Swagger', 'Render'],
-    },
-    {
-      title: 'Đa Khoa Vạn Thành — General Clinic Website',
-      subtitle: [
-        { kind: 'text', text: 'General clinic website · ' },
-        { kind: 'em', text: 'Web Developer' },
-      ],
-      linkLabel: 'dakhoavanthanh.vn',
-      linkHref: 'https://dakhoavanthanh.vn/',
-      bullets: [
-        [
-          { kind: 'text', text: 'Customized and developed clinic website interfaces on the ' },
-          { kind: 'strong', text: 'Haravan platform' },
-          { kind: 'text', text: ' using Liquid, HTML5, CSS3, and JavaScript.' },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Structured specialty service pages (Internal Medicine, ENT, Dental, Diagnostics, Health screening), doctor profiles, and multi-branch information.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Integrated online medical appointment and consultation forms connected to Google Sheets via Google Apps Script for automated lead handling.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Optimized on-page SEO, canonical URLs, schema markup, and mobile responsiveness for healthcare search discoverability.',
-          },
-        ],
-      ],
-      tags: ['Haravan', 'Liquid', 'JavaScript', 'HTML/CSS', 'SEO', 'Google Apps Script'],
-    },
-    {
-      title: 'VMI Group — Corporate Website',
-      subtitle: [
-        { kind: 'text', text: 'Corporate healthcare website · ' },
-        { kind: 'em', text: 'Web Developer' },
-      ],
-      linkLabel: 'vmigroup.com.vn',
-      linkHref: 'https://vmigroup.com.vn/',
-      bullets: [
-        [
-          { kind: 'text', text: 'Built and customized the corporate identity website on ' },
-          { kind: 'strong', text: 'Haravan' },
-          { kind: 'text', text: ' using Liquid templates, HTML5, modern CSS, and JavaScript.' },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Presented the corporate healthcare ecosystem, highlighting member brands (Nha Khoa Vạn Thành, Đa Khoa Vạn Thành) and group vision.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Built responsive UI sections, corporate contact, partnership inquiries, and recruitment application flows.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Implemented technical SEO, OpenGraph metadata, site verification, and performance optimizations.',
-          },
-        ],
-      ],
-      tags: ['Haravan', 'Liquid', 'JavaScript', 'Corporate Website', 'SEO', 'Web Development'],
-    },
-    {
-      title: 'Nha Khoa Vạn Thành Website',
-      subtitle: [
-        { kind: 'text', text: 'Dental clinic website · ' },
-        { kind: 'em', text: 'Web Developer' },
-      ],
-      linkLabel: 'nhakhoavanthanh.com.vn',
-      linkHref: 'https://nhakhoavanthanh.com.vn/',
-      bullets: [
-        [
-          { kind: 'text', text: 'Customized clinic website layouts and content using the ' },
-          { kind: 'strong', text: 'Haravan platform' },
-          { kind: 'text', text: ' and Liquid templates.' },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Integrated appointment and consultation forms with Google Sheets and workflow automation via n8n and Zalo OA.',
-          },
-        ],
-        [
-          {
-            kind: 'text',
-            text: 'Optimized SEO configuration, redirects, metadata, and responsive performance.',
-          },
-        ],
-      ],
-      tags: ['Haravan', 'Liquid', 'JavaScript', 'Google Sheets API', 'n8n', 'Zalo OA', 'SEO'],
+      tags: ['React Native', 'PayOS', 'MoMo', 'ZaloPay', 'GPS Maps', 'Text-to-Speech'],
     },
   ],
 
@@ -401,7 +224,7 @@ export const resumeContent: ResumeContent = {
       school: 'University of Information Technology (UIT) — VNU-HCM',
       date: '2025 — 2027',
       specialization: 'Information Technology',
-      thesisTitle: 'LMS — Online Learning Management System',
+      thesisTitle: 'LMS with RAG-based AI Tutor',
     },
     {
       degree: 'Applied B.Sc. Software Engineering',
@@ -417,38 +240,30 @@ export const resumeContent: ResumeContent = {
       label: 'Frontend & Mobile',
       highlight: true,
       items: [
-        'JavaScript',
-        'TypeScript',
         'ReactJS',
         'Next.js',
-        'React Native',
+        'TypeScript',
+        'JavaScript',
         'HTML5',
         'CSS3',
         'Tailwind CSS',
+        'React Native',
       ],
     },
     {
-      label: 'Backend & APIs',
+      label: 'APIs & AI',
       highlight: false,
-      items: ['Python', 'FastAPI', 'Node.js', 'RESTful APIs', 'Google Apps Script'],
+      items: ['REST APIs', 'NestJS', 'RAG', 'React Query'],
     },
     {
-      label: 'Database & Integrations',
+      label: 'Platforms & Integrations',
       highlight: false,
-      items: [
-        'Prisma',
-        'Supabase',
-        'Firebase',
-        'Firestore',
-        'Google Sheets API',
-        'Cloudinary',
-        'MoMo Integration',
-      ],
+      items: ['Haravan', 'Liquid', 'ZMP SDK', 'Prisma', 'Supabase', 'PayOS', 'MoMo', 'ZaloPay'],
     },
     {
       label: 'Tools & Workflow',
       highlight: false,
-      items: ['Git', 'GitHub', 'Figma', 'Swagger/OpenAPI', 'Render', 'Vercel', 'n8n'],
+      items: ['Git', 'GitHub', 'Vercel', 'GPS Maps', 'Text-to-Speech'],
     },
   ],
 
@@ -457,13 +272,11 @@ export const resumeContent: ResumeContent = {
     { name: 'English', level: 'Technical Reading & Comprehension', pct: 50 },
   ],
 
-  awards: [
-    'First Prize — Tourism Innovation and Startup Competition for Ho Chi Minh City and the Mekong Delta region (Viet Adventures project)',
-  ],
+  awards: ['1st Prize — HIST 2024 (Viet Adventures Travel App)'],
 
   footer: {
     fullName: 'NGUYỄN DUY TÂM',
-    roleLabel: 'Software Engineer',
+    roleLabel: 'Full-stack Developer',
     locationDate: 'HO CHI MINH CITY · 2026',
   },
 };
